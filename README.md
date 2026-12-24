@@ -24,11 +24,11 @@ No API key. No subscription. Pay per call in USDC on Base mainnet via [x402](htt
 
 | Service | Domain | Role |
 |---------|--------|------|
-| [Stability Oracle](https://github.com/untitledfinancial/dpx-stability-oracle) | `stability.untitledfinancial.com` | 10-layer signal backbone |
+| [Stability Oracle](https://github.com/untitledfinancial/dpx-stability-oracle) | `stability.untitledfinancial.com` | 11-layer signal backbone |
 | [ESG Oracle](https://github.com/untitledfinancial/dpx-esg-oracle) | `esg.untitledfinancial.com` | ESG scores → settlement fees |
 | [Compliance Oracle](https://github.com/untitledfinancial/dpx-compliance-public) | `compliance.untitledfinancial.com` | VoP · FATF R16 · AML |
 | **Intelligence API** | `intelligence.untitledfinancial.com` | Pay-per-call intelligence endpoints |
-| [DPX MCP Server](https://github.com/untitledfinancial/dpx-mcp) | `mcp.untitledfinancial.com` | 83 MCP tools for AI agents |
+| [DPX MCP Server](https://github.com/untitledfinancial/dpx-mcp) | `mcp.untitledfinancial.com` | 113 MCP tools for AI agents |
 
 ---
 
@@ -121,7 +121,7 @@ AI agents can access all intelligence endpoints without managing wallets directl
 
 ```
 intelligence.briefing  → MPP-gated macro briefing
-oracle.status          → full 10-layer oracle output including AI synthesis
+oracle.status          → full 11-layer oracle output including AI synthesis
 ```
 
 Install once, available in Claude Desktop, Cursor, and any MCP-compatible host:
